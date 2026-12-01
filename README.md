@@ -19,6 +19,8 @@ Cheatsheet pribadi buat dipakai **offline pas lomba** (kompetisi no-AI). Semua r
 | [osint.md](osint.md) | OSINT — reverse image, metadata, geolocation, people/username |
 | [misc.md](misc.md) | Misc — pyjail, bash jail, esolang, scripting, logic |
 | [templates/](templates/) | Exploit siap pakai (pwntools, fmtstr, ret2libc, shellcode, canary, web, crypto) |
+| [wu/](wu/) | Template WU reusable + aturan WU CSI (buat probation) |
+| [probation-tracker.md](probation-tracker.md) | Tracker progress 10 CTF + WU (CSI new gen 2026) |
 
 ## Cara pakai pas lomba
 1. **Baca soal → tentuin kategori → buka [decision-trees.md](decision-trees.md)** → ikutin cabang "kalau X → lakuin Y".
