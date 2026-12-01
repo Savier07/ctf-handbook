@@ -6,10 +6,11 @@
 
 ## Setup
 ```bash
-cd ~/recon/ctf/fmtstr-lab
+cd labs/fmtstr            # dari dalam repo ctf-handbook
 make                      # compile level1, level2, level3
 pip install pwntools      # kalau belum
 ```
+Di **VPS / Linux x86-64 native**: cukup `make` + `python3 solutions/solN.py` — **nggak perlu Docker/colima**. File `Dockerfile` & `lab.sh` cuma buat macOS (Apple Silicon).
 
 ### Di macOS (pakai Docker)
 ```bash
