@@ -1,6 +1,6 @@
 # FORENSIC — Forensics
 
-> Kategori luas. Penyisihan banyak high-value kelewat (warm, descuidado, traffis, King Stegano? semua 499-500). Mulai `file` + `binwalk` + `strings` selalu.
+> Kategori luas. Mulai `file` + `binwalk` + `strings` selalu.
 
 ## Triage file misterius
 ```bash
@@ -76,7 +76,7 @@ tshark -r f.pcap -z follow,tcp,ascii,0               # follow stream index 0
 - Wireshark GUI: **Follow TCP/HTTP/TLS Stream**, File → **Export Objects**, Statistics → Conversations/Protocol Hierarchy.
 - **USB keyboard** (HID): usage codes → tulisan (script `usbkeyboard`). **USB mouse**: rekonstruksi gerakan.
 - **DNS exfil**: data di subdomain. **ICMP**: data di payload. **TLS**: butuh key (SSLKEYLOGFILE) buat decrypt.
-- **RTP/VoIP** (kasus Pesan): Telephony → RTP → Stream Analysis → decode audio; `tshark -Y rtp -T fields -e rtp.payload`; cek `rtp.p_type` (0=PCMU/G.711).
+- **RTP/VoIP**: Telephony → RTP → Stream Analysis → decode audio; `tshark -Y rtp -T fields -e rtp.payload`; cek `rtp.p_type` (0=PCMU/G.711).
 - WiFi (WPA): `aircrack-ng -w rockyou.txt f.pcap` (butuh handshake).
 
 ## Memory dump (volatility3)
@@ -99,7 +99,7 @@ icat -o <offset> disk.img <inode> > out
 # atau mount:
 sudo mount -o loop,ro,offset=$((512*OFFSET)) disk.img /mnt
 ```
-Kasus Green Tree: `fls -r` → nama folder = potongan flag (urut angka → map karakter dari README).
+Trik: kadang nama folder/file (atau urutannya) = potongan flag — susun sesuai petunjuk.
 
 ## Git / version forensics
 ```bash

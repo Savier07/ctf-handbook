@@ -1,13 +1,13 @@
 # MISC — Miscellaneous
 
-> Campur: pyjail, bash jail, scripting, logic/game, esolang, sanity. Butuh kreatif + script cepat. Penyisihan: cleared Sanity/Cinnamoroll/Last Move/Pompompurin; miss minefields/archive/Simple chall.
+> Campur: pyjail, bash jail, scripting, logic/game, esolang, sanity. Butuh kreatif + script cepat.
 
 ## Sanity / free flag
 - Flag di deskripsi, Discord, rules/guidebook, QR, footer. `Ctrl+F "flag{"` / `grep -ar 'flag{'`.
 - Cek komentar HTML, EXIF, QR code, base64 di mana-mana.
 
 ## nc service / scripting cepat (jawab beruntun)
-Kasus kuis: server kasih N soal, jawab cepat sebelum timeout → otomatis pakai pwntools.
+Server kasih N soal, jawab cepat sebelum timeout → otomatis pakai pwntools.
 ```python
 from pwn import *
 import base64, codecs, re
@@ -55,7 +55,7 @@ __builtins__.__import__('os').system('sh')
 - **Emoji cipher**, **Braille**, **semaphore/flag**, **Base65536**.
 
 ## Game / logic / puzzle
-- Kasus "The Last Move": jawaban bukan di logic utama, tapi di **endpoint/tombol "verifikasi"** — cek request yang dikirim (intercept).
+- Kadang jawaban bukan di logic utama, tapi di **endpoint/tombol "verifikasi"** — cek request yang dikirim (intercept).
 - Chess: cari checkmate; perhatiin **siapa** yang di-mate (putih/hitam), notasi langkah.
 - Cek **SEMUA tombol/aksi/endpoint** di UI — sering ada yang kelewat/hidden.
 - Game web: baca JS, ubah variable (skor/health) di console, cheat via devtools, intercept API.

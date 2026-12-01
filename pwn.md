@@ -1,6 +1,6 @@
-# PWN — Binary Exploitation ⭐
+# PWN — Binary Exploitation
 
-> Area prioritas. Dari dasar → lanjut. Tiap teknik: *kapan dipakai → caranya → template*. Arsitektur default di sini x86-64 Linux.
+> Dari dasar ke lanjut. Tiap teknik: kapan dipakai → caranya → template. Arsitektur default x86-64 Linux.
 
 ## Daftar isi cepat
 Triage · Offset · ret2win · **Format string** · ret2libc · ROP lanjut · Canary/PIE · Shellcode · Syscall/ORW · **Heap** · seccomp · SROP · Stack pivot · ret2dlresolve · pwntools · GDB · Checklist
@@ -67,7 +67,7 @@ payload = b'A'*offset + p64(pop_rdi) + p64(0xdeadbeef) + p64(e.sym['win'])
 
 ---
 
-## 3. Format String ⭐ (gap utama — pelajarin serius)
+## 3. Format String
 **Gejala:** `printf(user_input)` tanpa format → kamu kendaliin format string.
 
 ### 3a. Cari offset argumen kita
@@ -104,7 +104,7 @@ Pakai `%hn` (2 byte) / `%hhn` (1 byte) biar gak perlu cetak milyaran char — tu
 
 ---
 
-## 4. ret2libc / bypass NX ⭐
+## 4. ret2libc / bypass NX
 **Kapan:** NX on, gak ada win, ada overflow → panggil `system("/bin/sh")` dari libc.
 ```python
 from pwn import *
@@ -307,4 +307,4 @@ set {int}0x... = 1             patch memori live
 - [ ] seccomp aktif? (`seccomp-tools dump` → ORW)
 - [ ] Statis / no leak → ret2dlresolve.
 - [ ] Menu malloc/free → ini heap (UAF/double-free/tcache).
-- [ ] Baca ulang disassembly — ada cek/konstanta tersembunyi (kayak int / Kok Ga Bisaaa)?
+- [ ] Baca ulang disassembly — ada cek/konstanta tersembunyi?

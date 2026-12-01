@@ -1,6 +1,6 @@
 # CRYPTO — Cryptography
 
-> Area yang bisa dikuatin (penyisihan cuma dapet multi-en-decode & kuis; miss Lost in FMIPA, dukun-classic, radig). Tool: **CyberChef offline**, Python `pycryptodome`, `RsaCtfTool`, SageMath, dCode.
+> Tool: **CyberChef offline**, Python `pycryptodome`, `RsaCtfTool`, SageMath, dCode.
 
 ## Identifikasi cepat
 | Ciri | Kemungkinan |
@@ -29,7 +29,7 @@ Base lain: base32/58/62/85/91, ascii85, uuencode, quoted-printable — semua ada
 
 ## Classical cipher (dCode / CyberChef)
 - **Caesar/ROT-n**: brute 25 shift.
-- **Vigenère**: butuh key (sering di deskripsi; kasus kuis: key `padi`, a=0..z=25). Tanpa key: Kasiski/IC → quipqiup.com.
+- **Vigenère**: butuh key (sering di deskripsi; perhatiin indexing `a=0..z=25` atau `a=1`). Tanpa key: Kasiski/IC → quipqiup.com.
 - **Substitution (monoalphabetic)**: frequency analysis → quipqiup.com.
 - **Atbash** (`a<->z`), **Affine** (`ax+b`), **Rail fence**, **Columnar transposition**, **Playfair**, **Bacon** (A/B → biner), **Morse**, **Tap code**, **Polybius**, **Nihilist**.
 - Clue tema (angka → huruf): A1Z26, phone keypad (T9), ASCII, book cipher.
@@ -46,7 +46,7 @@ for k in range(256):
 # repeating-key (vigenere-XOR): tentuin panjang key via Hamming distance, lalu solve per kolom
 ```
 
-## RSA ⭐ (paling sering muncul)
+## RSA (paling sering muncul)
 ```python
 from Crypto.Util.number import long_to_bytes, inverse, GCD
 # dasar:

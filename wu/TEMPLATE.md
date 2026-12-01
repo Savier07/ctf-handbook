@@ -33,6 +33,6 @@
 <!-- pwntools, Ghidra, Burp, CyberChef, volatility3, dsb -->
 
 ## AI Source
-<!-- Kalau event mewajibkan (kayak AgriHack): link share PUBLIK, satu per baris
+<!-- Kalau event mewajibkan: link share PUBLIK, satu per baris
      (mis. https://claude.ai/share/...), isinya sama antara WU & platform.
      Tulis "tidak pakai AI" kalau memang tidak. JANGAN link privat (/chat/). -->

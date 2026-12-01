@@ -1,6 +1,6 @@
 # REV — Reverse Engineering
 
-> Kekuatan kamu — jaga momentum. Tujuan: paham logika program buat nemu/bikin flag.
+> Tujuan: paham logika program buat nemu/bikin flag.
 
 ## Triage
 ```bash

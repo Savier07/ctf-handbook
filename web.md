@@ -1,6 +1,6 @@
 # WEB — Web Exploitation
 
-> Kekuatan kamu. Pakai **Burp** buat intercept/replay tiap request (Proxy → Repeater).
+> Pakai **Burp** buat intercept/replay tiap request (Proxy → Repeater).
 
 ## Triage / recon
 ```bash
@@ -116,12 +116,12 @@ python3 jwt_tool/jwt_tool.py <token> -C -d wordlist  # brute HS256 secret
 
 ## Auth logic / IDOR / race
 - **IDOR**: ganti `id=`, `user=`, UUID → akses resource orang lain.
-- **Logic flaw**: bandingin gimana token/validasi **DIBUAT** vs **DICEK** (kasus KRS: `course_id` ikut dibikin tapi gak ikut dicek saat enroll → token mata kuliah A dipakai enroll B).
+- **Logic flaw**: bandingin gimana token/validasi **DIBUAT** vs **DICEK** (sering ada nilai yang ikut dibikin tapi gak ikut dicek saat dipakai → token untuk A bisa dipakai di B).
 - **Mass assignment**: tambah field (`"isAdmin":true`) di body JSON.
 - **Race condition**: kirim banyak request paralel (kupon, saldo) — Burp Turbo Intruder / `httpx` async.
 
 ## Gotcha penting
-- **Content-Type**: body JSON gak kebaca kalau header salah → set `application/json` (kasus KRS "Course not found").
+- **Content-Type**: body JSON gak kebaca kalau header salah → set `application/json`.
 - Coba **semua HTTP method** (GET/POST/PUT/DELETE/PATCH), header custom (`X-Forwarded-For`, `X-Original-URL`), cookie flag.
 - Cek **race antar-field**, nilai negatif, integer overflow di harga/kuota.
 

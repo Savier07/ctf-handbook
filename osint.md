@@ -1,6 +1,6 @@
 # OSINT — Open Source Intelligence
 
-> Kekuatan kamu (dorothy, Sojourn, kepo, RCT). Prinsip: **clue sering literal** — baca deskripsi baik-baik, kerjain dari petunjuk konkret.
+> Prinsip: **clue sering literal** — baca deskripsi baik-baik, kerjain dari petunjuk konkret.
 
 ## Langkah 0: metadata dulu
 ```bash
@@ -27,7 +27,7 @@ Petunjuk: landmark, bahasa/tulisan plang, plat nomor, arah & panjang bayangan, v
 ## Orang / akun / username
 - **Sherlock**: `sherlock <username>` → cek ratusan platform. **WhatsMyName**, namechk.
 - Instagram/X/TikTok/LinkedIn/GitHub/Facebook: bio, postingan, tag lokasi, following, foto profil (reverse search).
-- Kasus kepo: format post IG `instagram.com/p/<ID>`; dari gambar → Lens → akun → bio → password di bio postingan lain.
+- Pola umum: dari gambar → reverse image → akun sosmed (IG `instagram.com/p/<ID>`) → bio (clue/password sering ditaruh di bio).
 - Email: **holehe** (akun terdaftar), hunter.io, haveibeenpwned (breach), Google dork `"email"`.
 - Nomor HP: truecaller, format internasional.
 
@@ -55,7 +55,7 @@ host domain.com ; nslookup domain.com
 - Cross-reference beberapa platform buat konfirmasi identitas (foto sama, username mirip, teman sama).
 - Wayback + Google cache buat konten yang udah dihapus.
 
-## Dokumen / buku / media (kasus dorothy)
+## Dokumen / buku / media
 - Clue sastra/film → cari judul (karakter → novel → edisi → halaman). Google Books, archive.org (buku full, cari halaman spesifik).
 - Metadata PDF (producer, tanggal) → persempit sumber.
 
